@@ -1,0 +1,5 @@
+{
+  "name": "Mock It Up",
+  "description": "Upload an image of your product and let AI generate a variety of professional mockup images for you in different settings and contexts.",
+  "requestFramePermissions": ["camera"]
+}
